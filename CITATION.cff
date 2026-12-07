@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "For the research behind this tutorial, please cite the manuscript below."
+type: software
+title: "How closed-loop logs shape the controllers we design"
+authors:
+  - given-names: Wenshuo
+    family-names: Wang
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "On the Reliability of Neural Surrogates for Control: From Closed-Loop Data"
+  authors:
+    - given-names: Wenshuo
+      family-names: Wang
+  year: 2026
+  url: "https://github.com/VinceWangVW/closed-loop-surrogates"

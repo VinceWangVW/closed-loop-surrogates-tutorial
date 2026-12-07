@@ -1,0 +1,179 @@
+{
+  "recipes": [
+    {
+      "name": "paper-64-128",
+      "family": "paper",
+      "width": 64,
+      "projection": 128
+    },
+    {
+      "name": "paper-32-128",
+      "family": "paper",
+      "width": 32,
+      "projection": 128
+    },
+    {
+      "name": "paper-16-128",
+      "family": "paper",
+      "width": 16,
+      "projection": 128
+    },
+    {
+      "name": "paper-8-128",
+      "family": "paper",
+      "width": 8,
+      "projection": 128
+    },
+    {
+      "name": "paper-32-64",
+      "family": "paper",
+      "width": 32,
+      "projection": 64
+    },
+    {
+      "name": "paper-16-32",
+      "family": "paper",
+      "width": 16,
+      "projection": 32
+    },
+    {
+      "name": "paper-8-16",
+      "family": "paper",
+      "width": 8,
+      "projection": 16
+    },
+    {
+      "name": "compact-64-1111",
+      "family": "compact",
+      "width": 64,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "compact-32-1111",
+      "family": "compact",
+      "width": 32,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "compact-16-1111",
+      "family": "compact",
+      "width": 16,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "compact-8-1111",
+      "family": "compact",
+      "width": 8,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "compact-64-112",
+      "family": "compact",
+      "width": 64,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "compact-32-112",
+      "family": "compact",
+      "width": 32,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "compact-16-112",
+      "family": "compact",
+      "width": 16,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "compact-8-112",
+      "family": "compact",
+      "width": 8,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "compact-64-22",
+      "family": "compact",
+      "width": 64,
+      "projection": 1,
+      "groups": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "compact-32-22",
+      "family": "compact",
+      "width": 32,
+      "projection": 1,
+      "groups": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "compact-16-22",
+      "family": "compact",
+      "width": 16,
+      "projection": 1,
+      "groups": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "compact-8-22",
+      "family": "compact",
+      "width": 8,
+      "projection": 1,
+      "groups": [
+        2,
+        2
+      ]
+    }
+  ],
+  "forecast_limit_seconds": 840
+}

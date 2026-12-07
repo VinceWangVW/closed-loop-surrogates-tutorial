@@ -1,0 +1,106 @@
+{
+  "recipe": {
+    "name": "compact-64-1111",
+    "family": "compact",
+    "width": 64,
+    "projection": 1,
+    "groups": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "epochs": 500,
+    "batch_size": 256,
+    "modes": 16
+  },
+  "rows_sha256": "e949fbab671e9ab9c7901faa3a57a459e151ad791649313e6da8c9189773af1d",
+  "sources": {
+    "compact_fno.py": "134f9920a0319845e4bf53ebd573d7736937ae5b44171c56035230334b39c191",
+    "paper_fno.py": "4e97e6800d8f22b9fb793138f6d78390280519364c110f15aea8abf480228b50",
+    "recipe.py": "58e074bab12fd3f7e8e7e476071eff1377d286d5371a77cb2427b40cd2011472",
+    "settings.py": "11ed99a42589f9c7b2f61544aa72bf793ed5779b441888de92c34e7b1a2554f5",
+    "surrogate.py": "248e166e392d220ca4feb4a44f17289822faeba0b753e05c38f7a70a808236d6",
+    "device.py": "6bd1bc71ee192d084b5a22c9119c6d14f475fe47efb693f621c213d711f9dd56",
+    "dpc.py": "040574d93166e499519c0e784843990339321f8eef2244598e466d0a0b7fff93",
+    "data.py": "f3e693650563fe537f00a0a0c1d2a9c4bf50f4294605045e4beff413216e70ba",
+    "plant.py": "c8d91be8b5696d1d881ef550097a86478204a57b17be2d856ef0bf3c9b10aac2",
+    "measurements.py": "89016e0fde7c58d22cafa0eba93eb2ace4ef2139ad6154448c9f1abaca81504c",
+    "experiment.py": "2c6963e35acf6117290d0a406a96c1e59bb2a4575d9698fd862100fdda6d591e",
+    "scan.py": "3fb82914c5eda53a28da6e35d2c1fb4f78dbfd7615b2044e2a53e26187e19bfd"
+  },
+  "runs": [
+    {
+      "receipt": "optional_scan.json",
+      "sha256": "226cc8c83514a8904bc715fe9d2f614701ea632153b16545f5b8c68a8d926746",
+      "elapsed_seconds": 3302.8319152410004,
+      "cases": [
+        [
+          0.0,
+          2027
+        ],
+        [
+          0.0,
+          2028
+        ],
+        [
+          0.0,
+          2029
+        ],
+        [
+          0.0,
+          2030
+        ],
+        [
+          0.0025,
+          2027
+        ],
+        [
+          0.0025,
+          2028
+        ],
+        [
+          0.0025,
+          2029
+        ],
+        [
+          0.0025,
+          2030
+        ],
+        [
+          0.0158,
+          2027
+        ],
+        [
+          0.0158,
+          2028
+        ],
+        [
+          0.0158,
+          2029
+        ],
+        [
+          0.0158,
+          2030
+        ],
+        [
+          0.04,
+          2027
+        ],
+        [
+          0.04,
+          2028
+        ],
+        [
+          0.04,
+          2029
+        ],
+        [
+          0.04,
+          2030
+        ]
+      ],
+      "backend": "cpu"
+    }
+  ]
+}

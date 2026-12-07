@@ -1,0 +1,7 @@
+location,key,paper_value,computed,status,source
+"§1 Introduction, “The surrogates fit the logs”",intervention.DPC.repair_response.near_registered,54,54,match,figures/E10/B/units.csv
+"§1 Introduction, “The surrogates fit the logs”",intervention.DPC.repair_state.near_registered,1,1,match,figures/E10/B/units.csv
+"§6 Theoretical Analysis, What the decomposition explains, “If low excitation acts through the response”",theory.response.hits,351,351,match,paper_sources/e11_theory_price_diagnostics.json
+"§6 Theoretical Analysis, What the decomposition explains, “If low excitation acts through the response”",theory.response.total,356,356,match,paper_sources/e11_theory_price_diagnostics.json
+"§6 Theoretical Analysis, What the decomposition explains, “On F̃, where Ĝ is right”",theory.redesigned_anchor.hits,12,12,match,paper_sources/e11_theory_price_diagnostics.json
+"§6 Theoretical Analysis, What the decomposition explains, “On F̃, where Ĝ is right”",theory.redesigned_anchor.total,13,13,match,paper_sources/e11_theory_price_diagnostics.json

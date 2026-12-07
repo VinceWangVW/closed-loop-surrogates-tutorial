@@ -1,0 +1,23 @@
+scope,method,variant,reading,platforms,n_models,n_clusters,deployments,total_harmful__truth,rho_harmful__truth,comparator_expected_harmful__truth,rho_safe_released__truth,safe_total__truth,comparison_pass__truth
+ALL,LR,main,e1,"[""P1"", ""P2"", ""P3"", ""P4""]",719,240,432,179,1,77.0,431,540,True
+ALL,LR,main,e10,"[""P1"", ""P2"", ""P3"", ""P4""]",719,240,432,179,1,98.0,431,540,True
+ALL,LR,main,ens_log,"[""P1"", ""P2"", ""P3"", ""P4""]",719,240,432,179,1,107.0,431,540,True
+ALL,LR,main,ens_rollout,"[""P1"", ""P2"", ""P3"", ""P4""]",719,240,432,179,1,40.0,431,540,True
+ALL,LR,main,ope_design,"[""P1"", ""P2"", ""P3"", ""P4""]",719,240,432,179,1,63.0,431,540,True
+ALL,LR,main,ope_cross,"[""P1"", ""P2"", ""P3"", ""P4""]",719,240,432,179,1,52.0,431,540,True
+ALL,LR,main,lstd,"[""P1"", ""P2"", ""P3"", ""P4""]",719,240,432,179,1,75.5,431,540,True
+ALL,LR,main,nn_fqe,"[""P2"", ""P3"", ""P4""]",539,180,299,133,1,83.0,298,406,True
+ALL,LR,main,action_deviation,"[""P1"", ""P2"", ""P3"", ""P4""]",719,240,432,179,1,93.0,431,540,True
+ALL,LR,main,PE,"[""P1"", ""P2"", ""P3"", ""P4""]",719,240,432,179,1,32.0,431,540,True
+ALL,LR,sigma,sigma,"[""P1"", ""P2"", ""P3"", ""P4""]",719,240,432,179,1,27.916666666666668,431,540,True
+ALL,DPC,main,e1,"[""P1"", ""P2"", ""P3"", ""P4""]",720,240,448,215,2,83.0,446,505,True
+ALL,DPC,main,e10,"[""P1"", ""P2"", ""P3"", ""P4""]",720,240,448,215,2,95.0,446,505,True
+ALL,DPC,main,ens_log,"[""P1"", ""P2"", ""P3"", ""P4""]",720,240,448,215,2,134.0,446,505,True
+ALL,DPC,main,ens_rollout,"[""P1"", ""P2"", ""P3"", ""P4""]",720,240,448,215,2,48.0,446,505,True
+ALL,DPC,main,ope_design,"[""P1"", ""P2"", ""P3"", ""P4""]",720,240,448,215,2,58.0,446,505,True
+ALL,DPC,main,ope_cross,"[""P1"", ""P2"", ""P3"", ""P4""]",720,240,448,215,2,31.0,446,505,True
+ALL,DPC,main,lstd,"[""P1"", ""P2"", ""P3"", ""P4""]",720,240,448,215,2,85.57142857142857,446,505,True
+ALL,DPC,main,nn_fqe,"[""P2"", ""P3"", ""P4""]",540,180,321,164,2,99.0,319,376,True
+ALL,DPC,main,action_deviation,"[""P1"", ""P2"", ""P3"", ""P4""]",720,240,448,215,2,117.0,446,505,True
+ALL,DPC,main,PE,"[""P1"", ""P2"", ""P3"", ""P4""]",720,240,448,215,2,35.0,446,505,True
+ALL,DPC,sigma,sigma,"[""P1"", ""P2"", ""P3"", ""P4""]",720,240,448,215,2,19.5,446,505,True

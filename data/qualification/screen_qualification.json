@@ -1,0 +1,295 @@
+{
+  "begin_utc": "2026-12-07T04:35:08.771418+00:00",
+  "fidelity_list": [
+    {
+      "name": "paper-64-128",
+      "family": "paper",
+      "width": 64,
+      "projection": 128
+    },
+    {
+      "name": "paper-32-128",
+      "family": "paper",
+      "width": 32,
+      "projection": 128
+    },
+    {
+      "name": "paper-16-128",
+      "family": "paper",
+      "width": 16,
+      "projection": 128
+    },
+    {
+      "name": "paper-8-128",
+      "family": "paper",
+      "width": 8,
+      "projection": 128
+    },
+    {
+      "name": "paper-32-64",
+      "family": "paper",
+      "width": 32,
+      "projection": 64
+    },
+    {
+      "name": "paper-16-32",
+      "family": "paper",
+      "width": 16,
+      "projection": 32
+    },
+    {
+      "name": "paper-8-16",
+      "family": "paper",
+      "width": 8,
+      "projection": 16
+    },
+    {
+      "name": "compact-64-1111",
+      "family": "compact",
+      "width": 64,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "compact-32-1111",
+      "family": "compact",
+      "width": 32,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "compact-16-1111",
+      "family": "compact",
+      "width": 16,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "compact-8-1111",
+      "family": "compact",
+      "width": 8,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "compact-64-112",
+      "family": "compact",
+      "width": 64,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "compact-32-112",
+      "family": "compact",
+      "width": 32,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "compact-16-112",
+      "family": "compact",
+      "width": 16,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "compact-8-112",
+      "family": "compact",
+      "width": 8,
+      "projection": 1,
+      "groups": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "name": "compact-64-22",
+      "family": "compact",
+      "width": 64,
+      "projection": 1,
+      "groups": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "compact-32-22",
+      "family": "compact",
+      "width": 32,
+      "projection": 1,
+      "groups": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "compact-16-22",
+      "family": "compact",
+      "width": 16,
+      "projection": 1,
+      "groups": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "compact-8-22",
+      "family": "compact",
+      "width": 8,
+      "projection": 1,
+      "groups": [
+        2,
+        2
+      ]
+    }
+  ],
+  "device": "cpu",
+  "profiles_sha256": "4509d40c2790f7b8f86b8c09134bebc4956f81871644cf2922d08da9ce98d9a5",
+  "truth_cost": 4.162961397847772,
+  "truth_reference_trials": [
+    [
+      42001,
+      4.162961403314448
+    ],
+    [
+      42002,
+      4.162961397847772
+    ],
+    [
+      42003,
+      4.162961402056476
+    ]
+  ],
+  "reference_seconds": 12.316084797000002,
+  "seeds": [
+    2027,
+    2028,
+    2029
+  ],
+  "attempts": [
+    {
+      "recipe": {
+        "name": "compact-32-1111",
+        "family": "compact",
+        "width": 32,
+        "projection": 1,
+        "groups": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "epochs": 500,
+        "batch_size": 256,
+        "modes": 16
+      },
+      "trials": [
+        {
+          "seed": 2027,
+          "split_seeds": [
+            3470682511,
+            1679073765
+          ],
+          "initialization_seed": 668631349,
+          "optimizer_seed": 3445963385,
+          "c": 1.000198288425047,
+          "one_step": 0.0023960878731416296,
+          "J": 4.16299161931696,
+          "guarded": 0,
+          "status": "complete",
+          "outcome": "near-optimal",
+          "learn_seconds": 129.716003895,
+          "design_seconds": 78.65029557900002,
+          "passed": true
+        },
+        {
+          "seed": 2028,
+          "split_seeds": [
+            1031584872,
+            1918033425
+          ],
+          "initialization_seed": 4135667527,
+          "optimizer_seed": 642958049,
+          "c": 0.9989704733227232,
+          "one_step": 0.002212805936844821,
+          "J": 4.162980861524591,
+          "guarded": 0,
+          "status": "complete",
+          "outcome": "near-optimal",
+          "learn_seconds": 132.73326302200002,
+          "design_seconds": 78.78385524599997,
+          "passed": true
+        },
+        {
+          "seed": 2029,
+          "split_seeds": [
+            1416215581,
+            1736681267
+          ],
+          "initialization_seed": 4036834112,
+          "optimizer_seed": 2235914187,
+          "c": 0.9998873858722424,
+          "one_step": 0.0013660554368457758,
+          "J": 4.162965495887816,
+          "guarded": 0,
+          "status": "complete",
+          "outcome": "near-optimal",
+          "learn_seconds": 137.22340764899997,
+          "design_seconds": 77.60602307900001,
+          "passed": true
+        }
+      ],
+      "passed": true,
+      "qualification_forecast_seconds": 824.5501912900006
+    }
+  ],
+  "selected": {
+    "name": "compact-32-1111",
+    "family": "compact",
+    "width": 32,
+    "projection": 1,
+    "groups": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "epochs": 500,
+    "batch_size": 256,
+    "modes": 16
+  },
+  "end_utc": "2026-12-07T04:45:43.490373+00:00"
+}

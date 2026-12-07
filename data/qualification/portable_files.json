@@ -1,0 +1,10 @@
+{
+  "archived_freeze_receipt": "recipe_freeze.json",
+  "archived_hash_field": "locked_inputs",
+  "sha256": {
+    "bench_native.py": "4254956272d9c7d8fb81b3814b610cf89e5790f14135e37dd896a7b4a795a08d",
+    "qualify.py": "58dc4e3e948e631ceaf8bdb4390f53eb401b5475cc1822f14b5227addf24a577",
+    "borderline64.py": "4b74d6468cb3e750cc8ccdc1cd6ce403b679049f367d01c919a9ab8c8ebae4d0",
+    "protocol.md": "ae12db78a673b4f28e6de6407a79d53e36e15b97ab353865629de7a662c0fe73"
+  }
+}

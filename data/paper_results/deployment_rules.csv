@@ -1,0 +1,10 @@
+rule,scope,sigma,positive_sigma_clusters,positive_sigma_models,deployment_count,positive_sigma_deployment_fraction,harmful_clusters__truth,allowed_harmful_clusters,upper95_positive_sigma_denominator__truth,fraction_of_improvement_to_reference__truth
+rho_LR,ALL,positive,240,720,432,0.6,1,6,0.01961259962870235,0.529702940467831
+debiased_LR,ALL,positive,240,720,643,0.8930555555555556,1,6,0.01961259962870235,0.8390716271989825
+debiased_DPC,ALL,positive,240,720,666,0.925,13,6,0.0847405858062141,0.8462300911713412
+D0_LR,ALL,positive,240,720,651,0.9041666666666667,91,6,0.43367876247221315,0.4332659896011105
+unchecked_corrected_LR,ALL,positive,240,720,720,1.0,8,6,0.05933924198596146,0.8905892471602267
+always_LR,ALL,positive,240,720,719,0.9986111111111111,98,6,0.46324155077473367,0.411239874986127
+always_DPC,ALL,positive,240,720,720,1.0,122,6,0.5631962672736364,0.2625366295907757
+always_old,ALL,positive,240,720,0,0.0,0,6,0.012404638050409015,0.0
+practical_protection,ALL,positive,240,720,643,0.8930555555555556,94,6,0.4463719994069359,0.38021423540736177

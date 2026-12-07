@@ -1,0 +1,115 @@
+{
+  "begin_utc": "2026-12-07T04:37:08.783652+00:00",
+  "recipe": {
+    "name": "compact-64-1111",
+    "family": "compact",
+    "width": 64,
+    "projection": 1,
+    "groups": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "epochs": 500,
+    "batch_size": 256,
+    "modes": 16
+  },
+  "backend": "cpu",
+  "truth_cost": 4.162961397847772,
+  "truth_reference_trials": [
+    [
+      42001,
+      4.162961403314448
+    ],
+    [
+      42002,
+      4.162961397847772
+    ],
+    [
+      42003,
+      4.162961402056476
+    ]
+  ],
+  "reference_seconds": 12.943210340000002,
+  "seeds": [
+    2027,
+    2028,
+    2029
+  ],
+  "trials": [
+    {
+      "seed": 2027,
+      "split_seeds": [
+        3470682511,
+        1679073765
+      ],
+      "initialization_seed": 668631349,
+      "optimizer_seed": 3445963385,
+      "c": 0.9999145331590481,
+      "one_step": 0.0019169693606020397,
+      "J": 4.162967806114423,
+      "guarded": 0,
+      "status": "complete",
+      "outcome": "near-optimal",
+      "learn_seconds": 170.940591123,
+      "design_seconds": 77.82084249599998,
+      "passed": true
+    },
+    {
+      "seed": 2028,
+      "split_seeds": [
+        1031584872,
+        1918033425
+      ],
+      "initialization_seed": 4135667527,
+      "optimizer_seed": 642958049,
+      "c": 0.9992778573211818,
+      "one_step": 0.0020599608568454345,
+      "J": 4.162994473369018,
+      "guarded": 0,
+      "status": "complete",
+      "outcome": "near-optimal",
+      "learn_seconds": 168.749900164,
+      "design_seconds": 77.72996645299997,
+      "passed": true
+    },
+    {
+      "seed": 2029,
+      "split_seeds": [
+        1416215581,
+        1736681267
+      ],
+      "initialization_seed": 4036834112,
+      "optimizer_seed": 2235914187,
+      "c": 0.9994237562952317,
+      "one_step": 0.001811239009004845,
+      "J": 4.162963505848397,
+      "guarded": 0,
+      "status": "complete",
+      "outcome": "near-optimal",
+      "learn_seconds": 161.94150699400006,
+      "design_seconds": 75.05741807699997,
+      "passed": true
+    }
+  ],
+  "extra_design_seconds": {
+    "response_one": {
+      "wall_seconds": 78.73231424599999,
+      "status": "complete"
+    },
+    "anchor": {
+      "wall_seconds": 148.78946102999998,
+      "status": "complete"
+    },
+    "response_two": {
+      "wall_seconds": 78.78437624600008,
+      "status": "complete"
+    }
+  },
+  "passed": true,
+  "profile_sha256": "4509d40c2790f7b8f86b8c09134bebc4956f81871644cf2922d08da9ce98d9a5",
+  "conservative_default_seconds": 841.7722291,
+  "disposition": "Qualified under complete-work-unit timing",
+  "end_utc": "2026-12-07T04:54:27.374249+00:00"
+}

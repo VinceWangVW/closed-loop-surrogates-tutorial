@@ -1,0 +1,125 @@
+{
+  "repository": "https://github.com/VinceWangVW/closed-loop-surrogates",
+  "commit": "e73c9aa441fc6a9165079eb690c83c7fc634eb32",
+  "derived_figures": {
+    "response_curve": {
+      "recipe": "Figure 2(a): pool all three operator families, then compute median and 0.25/0.75 quantiles of c in each platform/tier.",
+      "upstream_script": "paper/figures/make_mechanism.py",
+      "upstream_script_sha256": "99febca624caa43406c2983fa039e8bc5cae672fe4ff3fb0b21a1834f7b3ad42"
+    },
+    "one_step_curve": {
+      "recipe": "Figure 2(b): divide each one-step error by the LOG0 median in its own platform/family before computing platform/tier pooled median and quartiles.",
+      "upstream_script": "paper/figures/make_mechanism.py",
+      "upstream_script_sha256": "99febca624caa43406c2983fa039e8bc5cae672fe4ff3fb0b21a1834f7b3ad42"
+    },
+    "interventions": {
+      "recipe": "Figure 2(d): count each original categorical outcome under each of the three interventions. Optional held-out-error companion uses raw e1; pair by cluster/family.",
+      "upstream_script": "paper/figures/make_mechanism.py",
+      "upstream_script_sha256": "99febca624caa43406c2983fa039e8bc5cae672fe4ff3fb0b21a1834f7b3ad42"
+    },
+    "matched_gate": {
+      "recipe": "Figure 3(c): absolute harmful admissions for the gate and expected counts for the matched checks, with neural FQE restricted to P2–P4.",
+      "upstream_script": "paper/figures/make_prediction.py",
+      "upstream_script_sha256": "7040acec256d8364ebce75ecbfa15f621d56bc070fb2b142f01216133d85be13"
+    },
+    "deployment_rules": {
+      "recipe": "Ninth rule highlighted; x = square root of raw harmful cluster count, y = 100 times raw fraction of attainable improvement. Tick labels are raw counts.",
+      "upstream_script": "paper/figures/make_mitigation.py",
+      "upstream_script_sha256": "79bb2324abd8340ed2e9ff7c003d833f8f4c6ad98919c1d14b861458dc4d6389"
+    },
+    "theory_dominance": {
+      "recipe": "Figure 8: plot finite_raw_A / D and (finite_raw_Bx + finite_raw_Bw) / D. Clip display to [−0.58,1.58] as in the plotting script. Use the declared v12 dominance criterion, which includes interaction in the comparison.",
+      "upstream_script": "paper/figures/make_theory.py",
+      "upstream_script_sha256": "367d1c8b8102b223ac3f4bb670659f9c777761f4b2730fdc55440d1a6b0610e7"
+    }
+  },
+  "files": {
+    "fresh_seed_curves.csv": {
+      "sources": [
+        {
+          "path": "results/figures/E11_1D_analysis/measures.csv",
+          "sha256": "3ebc2d3b700ac7ff6ad5b9da17ca82c954c096b755109605ef52862f05c7a956"
+        }
+      ],
+      "sha256": "b8bad4800e5bebc68045838530ecc9698e84d2484a4bfcae533f7504f7490c85",
+      "records": 576,
+      "selection": "All DPC rows in LOG0, LOG2, LOG3 and LOG4."
+    },
+    "p1_fno_outcomes.csv": {
+      "sources": [
+        {
+          "path": "results/figures/E11/units.csv",
+          "sha256": "1a2e578a498e226a024c8b7de6daffbd80f47d39e02bd5d898b7417e514f889f"
+        }
+      ],
+      "sha256": "cb59a63e1a7bd8013dd096a3bb390261fed4fbf42d6a4a1de4dac28b797becef",
+      "records": 48,
+      "selection": "The 48 P1 FNO DPC outcomes from the same four fresh-seed tiers."
+    },
+    "intervention_outcomes.csv": {
+      "sources": [
+        {
+          "path": "results/figures/E10/B/units.csv",
+          "sha256": "5060d885069b33a9e0b9878299b1700391bcadc7e0ddf3964d2414f0dbd1af9c"
+        },
+        {
+          "path": "results/figures/E10/B/measures.csv",
+          "sha256": "fb1d67fbb90fb7c64c2f6f6e727e4a92a339a7eb261c4d4f4a82826bb1f97e36"
+        }
+      ],
+      "sha256": "c8162b840f2e0a49a008acbfa70939df707dd093ebab6cf2bbf554ef6f88523c",
+      "records": 192,
+      "selection": "Primary intervention cohort DPC only, three arms. Outcomes from units; one-step errors from the measures join at (unit_id, controller)."
+    },
+    "matched_gates.csv": {
+      "sources": [
+        {
+          "path": "results/figures/E11_1D_analysis/figures_data/cross_tier_matching.csv",
+          "sha256": "72202e561ce48a125ede57e8b578eb3a361795292197fdc5e95e483098f395bd"
+        }
+      ],
+      "sha256": "c36828d5e53fff6fd208be4a1703006183848299f6a3aa60cdc76f2d70bf201d",
+      "records": 22,
+      "selection": "All-platform cross-tier comparisons; main is the ten-check family by method. The nominal-sigma comparator is included separately, as in Figure 3(c). Ties are represented by expected counts."
+    },
+    "deployment_rules.csv": {
+      "sources": [
+        {
+          "path": "results/figures/E11_1D_analysis/figures_data/rule_risk_and_loss.csv",
+          "sha256": "d3971001f27bf55354561eef209b3d9b29b7f54cd849bb87ef3eb03d8f1a8f53"
+        }
+      ],
+      "sha256": "a80438bb301d0a415db79703f2555897bf5ce13043ee12f31a6cff88cd76015d",
+      "records": 9,
+      "selection": "The exact nine Figure 4(c) rules among excited fresh-seed clusters. The paper Figure 4(c) omits the smaller-rho rule."
+    },
+    "theory_harmful_prices.csv": {
+      "sources": [
+        {
+          "path": "results/figures/E11T/reprice/full/prices.csv",
+          "sha256": "a421ed292f8b6520b2e7fdf1ed7aa1e6966c7c7856c403be12f410caf1940436"
+        }
+      ],
+      "sha256": "571d7b75b255846f67a61d35c6f08978d79247815556ab3c53136504122aabf3",
+      "records": 369,
+      "selection": "All complete harmful DPC repricings used in the paper's theory scatter."
+    },
+    "manuscript_headlines.csv": {
+      "sources": [
+        {
+          "path": "results/paper_expected/paper_number_checks.csv",
+          "sha256": "b67387d36907a2d809d6c97b1cfcfe46826b1a51396d50b1a1ef58b3e311e7ea"
+        }
+      ],
+      "sha256": "049759f9ad5d3a28bdec498b5347e8feea1b0dbeaf1cd16f6e25baee6cfb1485",
+      "records": 6,
+      "selection": "The first matching v12 comparison for each intervention and theory count displayed on the slides."
+    }
+  },
+  "manuscript": {
+    "version": "v12",
+    "archive": "paper_v12_arxiv_final_source.zip",
+    "archive_sha256": "a6657c5f4d75171593252768b3d4777a27508ea4eb1a296ff27a337f4d4c0bae",
+    "main_tex_sha256": "2c18090808ca6de34d7b3c408f0dce084062f791fd4746008bef76d7d2ccd5b7"
+  }
+}
